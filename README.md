@@ -209,3 +209,59 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
 </a>
 
 Made with [contrib.rocks](https://contrib.rocks).
+
+<!-- openbot-details -->
+## Detailed overview
+
+- **Main language:** not detected
+- **Last updated:** 2025-08-21
+- **License:** Other
+
+### Project structure
+
+- `.dockerignore`
+- `.gitattributes`
+- `.github/`
+- `.gitignore`
+- `.gitmodules`
+- `.husky/`
+- `.nvmrc`
+- `.nxignore`
+- `.prettierignore`
+- `.prettierrc.json`
+- `.python-version`
+- `.tool-versions`
+- `.vscode/`
+- `.yarnrc`
+- `AGENTS.md`
+- `CLAUDE.md`
+- `CODEOWNERS`
+- `LICENSE`
+- `SECURITY.md`
+- `SQS_LICENSE`
+- `artifacthub-repo.yml`
+- `babel.config.json`
+- `charts/`
+- `docs/`
+- `eslint-local-rules/`
+- `eslint.config.mjs`
+- `examples/`
+- `globalSetup.ts`
+- `hosting/`
+- `i18n/`
+- `index.yaml`
+- `lerna.json`
+- `nx.json`
+- `package.json`
+- `packages/`
+- `pull_request_template.md`
+- `scripts/`
+- `tsconfig.build.json`
+- `yarn.lock`
+
+### Getting started
+
+```bash
+npm install
+npm run setup
+```
